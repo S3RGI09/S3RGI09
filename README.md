@@ -1,29 +1,62 @@
-<p align="center">
-  <img src="s3rgi09.png" width="500px">
-</p>
+<!--
+  Profile README · S3RGI09
+  Keep this page focused on shipped work, current interests and clear project links.
+-->
 
-# 
+<div align="center">
 
-<p align="center">
-  <img src="typing_text.svg" width="500px">
-  <br>
-  <img src="triangle.svg" width="32px">
-</p>
+  <img src="s3rgi09.png" width="460" alt="S3RGI09">
 
-👋 Hi, i’m **Sergio**, a cybersecurity enthusiast with a passion for programming.
+  <h1>Sergio</h1>
+  <p><strong>Independent Developer · Cybersecurity · Linux & Networking</strong></p>
 
-❤️ I love **programming** and **cybersecurity**, everything I know I **learned on my own**, and it is something I am proud of, as I have developed a great **ability** to learn new things every day.
+  <p>
+    <a href="https://s3rgi09.github.io/">Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/S3RGI09?tab=repositories">Repositories</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/S3RGI09/obscura">Obscura</a>
+  </p>
 
-💤 I learned to program one day when I was 10 years old **because I was bored**, from then on, I developed a **great passion** for cybersecurity and I usually program in my free time for **FreeBSD**, **Debian** and **Nmap Project**, **OWASP**, on my **personal projects** and **Vuln Bounty Hunter at [HackerOne](https://hackerone.com/s3rgi09)**.
+</div>
 
-🇪🇸 I'm from **Spain**
+---
 
-🕵️‍♂️ Offer various services dedicated to IT that you can see on [CyberForecast](https://cyberforecast.pages.dev)
+## About
 
-🌐 You can learn more about me on my website: [s3rgi09.github.io](https://s3rgi09.github.io/)
+I'm a self-taught developer from Spain interested in how software and infrastructure work — from low-level systems and networks to practical security tools.
 
-📨 You can contact me via: 
+I learn by building, testing and documenting projects. Most of my work focuses on solving concrete problems with small, understandable tools rather than adding complexity for its own sake.
 
-E-mail: [s3rgi09@iname.com](mailto://s3rgi09.iname.com) (Without PGP)
+## Selected projects
 
-[![s3rgi09 github stats](https://github-readme-stats.vercel.app/api?username=s3rgi09&count_private=true&show_icons=true&title_color=ff0000&icon_color=cc0000&text_color=ff4d4d&bg_color=000000)](https://github.com/s3rgi09)
+| Project | What it does | Focus |
+| --- | --- | --- |
+| [**Obscura**](https://github.com/S3RGI09/obscura) | Creates and restores encrypted 7z archives with integrity verification. | Python · Encryption |
+| [**LAB Dashboard**](https://github.com/S3RGI09/LAB-Dashboard) | Monitors Linux agents and system health across a local network. | Go · C · Linux |
+| [**FixerMac**](https://github.com/S3RGI09/FixerMac) | Diagnostic and maintenance toolkit for macOS. | Shell · macOS |
+| [**DNSInspector**](https://github.com/S3RGI09/DNSInspector) | Collects and inspects common DNS records for a domain. | Python · DNS |
+| [**ProxyFlow**](https://github.com/S3RGI09/ProxyFlow) | Checks public proxy endpoints and measures basic connection performance. | Python · Networking |
+| [**FastHost**](https://github.com/S3RGI09/FastHost) | Lightweight local web-serving utilities. | Python · HTTP |
+| [**Opusly**](https://github.com/S3RGI09/Opusly) | Converts audio files to the Opus format using FFmpeg. | Bash · FFmpeg |
+
+## Areas of interest
+
+- Cybersecurity, network analysis and defensive tooling
+- Linux systems, infrastructure and self-hosting
+- Networking, DNS and service monitoring
+- Python, Go, C and Bash
+- Automation, command-line interfaces and web development
+
+## How I work
+
+- **Build practical things.** Prefer tools with a clear purpose and understandable behaviour.
+- **Learn in public.** Document decisions, limitations and what still needs work.
+- **Take security seriously.** Be explicit about trust boundaries, safe defaults and unfinished features.
+
+## Find me
+
+- **Portfolio:** [s3rgi09.github.io](https://s3rgi09.github.io/)
+- **GitHub:** [@S3RGI09](https://github.com/S3RGI09)
+
+<sub>Based in Spain · Always learning, building and improving.</sub>
