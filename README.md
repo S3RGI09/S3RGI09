@@ -15,7 +15,7 @@
     &nbsp;·&nbsp;
     <a href="https://github.com/S3RGI09?tab=repositories">Repositories</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/S3RGI09/obscura">Obscura</a>
+    <a href="https://cyberforecast.pages.dev/">CyberForecast</a>
   </p>
 
 </div>
